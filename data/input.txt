@@ -1,0 +1,60 @@
+TINY STORIES CORPUS (Public Domain)
+
+Story 1: The Clockmaker
+Once upon a small town, there lived a clockmaker named Ada.
+She loved the quiet tick, tick, ticking of gears and springs.
+Every morning, she wound the town clock and listened for the chime.
+One day, the clock paused at noon and refused to strike.
+Ada opened the back panel, found a bent tooth on a brass wheel,
+and filed it smooth with patience and care.
+When she closed the case, the clock exhaled a soft click,
+then rang twelve clear notes that floated over the square.
+People cheered. Ada smiled. The day moved again.
+
+Story 2: The Bridge
+There was a river that split the village into West and East.
+Children on one side waved to the other and shouted jokes.
+“Build a bridge,” said the baker. “Bake a bridge,” joked the miller.
+They carried planks, hammered posts, and knotted ropes.
+On the seventh evening, they walked to the middle and met.
+One child offered an apple; the other shared a song.
+The river still ran, but now there was a way across.
+Some said the bridge was wood. Others said it was trust.
+
+Story 3: The Library at Night
+At midnight, the library breathed like a sleeping animal.
+Shelves held their breath as the moonlight pooled on the floor.
+A mouse nibbled a bookmark and blinked at the poetry aisle.
+Letters shuffled softly within their words, stretching their legs.
+“Hush,” whispered the atlas. “We carry entire worlds.”
+“And commas,” said the grammar, “carry the pause.”
+A draft rustled a page. The page rustled back.
+By dawn, every book settled, ready to be read again.
+
+Fragments & Patterns
+hello world
+hello there
+hello again
+this is a tiny corpus for a tiny model
+repeat, repeat, repeat
+123 456 7890
+punctuation: . , ; : ! ? ( ) [ ] { } " ' - _ + = / \
+whitespace -> tabs, spaces, and newlines
+
+Dialogues
+Alice: Are we late?
+Bob: Only if time cares.
+Alice: Time always cares.
+Bob: Then let’s walk faster.
+
+Lists
+- apples
+- bananas
+- cherries
+
+Haiku
+Gears turn in silence
+brass teeth catch the sun at noon
+time rings like a bell
+
+

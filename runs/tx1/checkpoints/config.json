@@ -1,0 +1,13 @@
+{
+  "model": "transformer",
+  "config": {
+    "vocab_size": 81,
+    "block_size": 128,
+    "n_embd": 128,
+    "n_head": 4,
+    "n_layer": 2,
+    "dropout": 0.1,
+    "device": "cpu",
+    "tie_weights": true
+  }
+}
